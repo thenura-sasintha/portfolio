@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thenura Sasintha - Culinary Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav>
+            <h1>Thenura Sasintha</h1>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger" id="burger-menu">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <img src="WhatsApp_Image_2025-10-29_at_11.30.57_a14e64fc-removebg-preview.png" alt="Profile Picture of Thenura Sasintha" class="profile-img">
+            <h2>Chef & Culinary Artist</h2>
+            <p>Welcome to my gallery of culinary creations. I specialize in combining traditional flavors with modern techniques to deliver unforgettable dining experiences.</p>
+            <a href="#portfolio" class="cta-button">View My Work</a>
+        </div>
+    </section>
+
+    <section id="portfolio" class="gallery-section">
+        <h3>My Culinary Creations</h3>
+        <div class="gallery-grid">
+            
+            <div class="gallery-item" data-type="image" data-src="IMG-20250806-WA0023.jpg">
+                <img src="IMG-20250806-WA0023.jpg" alt="Dish 1">
+            </div>
+            <div class="gallery-item" data-type="image" data-src="IMG-20250807-WA0005.jpg">
+                <img src="IMG-20250807-WA0005.jpg" alt="Dish 2">
+            </div>
+            <div class="gallery-item" data-type="image" data-src="IMG-20250807-WA0009.jpg">
+                <img src="IMG-20250807-WA0009.jpg" alt="Dish 3">
+            </div>
+            <div class="gallery-item" data-type="image" data-src="IMG-20251024-WA0004.jpg">
+                <img src="IMG-20251024-WA0004.jpg" alt="Dish 4">
+            </div>
+            <div class="gallery-item" data-type="image" data-src="IMG-20251024-WA0006.jpg">
+                <img src="IMG-20251024-WA0006.jpg" alt="Dish 5">
+            </div>
+            <div class="gallery-item" data-type="image" data-src="IMG-20250830-WA0042.jpg">
+                <img src="IMG-20250830-WA0042.jpg" alt="Dish 6">
+            </div>
+            <div class="gallery-item" data-type="image" data-src="WhatsApp Image 2025-10-29 at 12.51.54_49fece9e.jpg">
+                <img src="WhatsApp Image 2025-10-29 at 12.51.54_49fece9e.jpg" alt="Dish 7">
+            </div>
+
+            <div class="gallery-item video-item" data-type="video" data-src="VID-20250806-WA0025.mp4">
+                <img src="IMG-20250807-WA0009.jpg" alt="Video Preview 1"> 
+                <span class="play-icon">▶</span>
+            </div>
+            <div class="gallery-item video-item" data-type="video" data-src="VID-20250805-WA0017.mp4">
+                <img src="IMG-20250806-WA0023.jpg" alt="Video Preview 2">
+                <span class="play-icon">▶</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h3>Get in Touch</h3>
+        <form action="#" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="cta-button">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Thenura Sasintha. All Rights Reserved.</p>
+    </footer>
+
+    <div id="mediaModal" class="modal">
+        <span class="close-btn">&times;</span>
+        <div class="modal-content-container">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
